@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900 transition-colors duration-300 font-sans;
+  background-color: #F8FAFC; /* Light gray/white bg */
+}
+
+/* Custom Scrollbar for sleek look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+  background: #007BFF; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #004080; 
+}
